@@ -3,3 +3,7 @@ __pycache__/
 *.apk
 *.mcmod
 build/
+*.xcodeproj/
+xcuserdata/
+DerivedData/
+.DS_Store

@@ -53,6 +53,11 @@ Russian UI, your own themes, meme models, a Clawd pet on the composer and mods y
 Everything lives in **Моды** (Mods) in the side menu. Changes that need a restart pile up, and a bar at
 the bottom of the Mods screen restarts Claude once when you are done.
 
+## iOS
+
+There is a SwiftUI port in [`ios/`](ios): a standalone app with your own API key, not a patch of the
+Claude app (iOS does not allow that). See [`ios/README.md`](ios/README.md) for what is and is not ported.
+
 ## Install
 
 1. Download [`MargyC.apk`](https://github.com/narezy/MargyC/raw/Download/MargyC.apk) from the

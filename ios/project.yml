@@ -1,0 +1,24 @@
+name: MargyC
+options:
+  bundleIdPrefix: cat.narezany
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  MargyC:
+    type: application
+    platform: iOS
+    sources: [MargyC]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: cat.narezany.margyc
+        MARKETING_VERSION: "1.3.1"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_KEY_CFBundleDisplayName: MargyC
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_NSFaceIDUsageDescription: "Разблокировка MargyC / Unlock MargyC"
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
