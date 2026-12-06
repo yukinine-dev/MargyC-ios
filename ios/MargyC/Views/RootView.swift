@@ -76,7 +76,8 @@ struct RootTabs: View {
 
     var body: some View {
         TabView {
-            ChatView().tabItem { Label(tr("Чат", "Chat"), systemImage: "bubble.left.and.bubble.right") }
+            WebTab().tabItem { Label("Claude", systemImage: "sparkles") }
+            ChatView().tabItem { Label("API", systemImage: "bubble.left.and.bubble.right") }
             ThemesView().tabItem { Label(tr("Темы", "Themes"), systemImage: "paintpalette") }
             StatsView().tabItem { Label(tr("Цифры", "Stats"), systemImage: "chart.bar") }
             GameView().tabItem { Label(tr("Игра", "Game"), systemImage: "gamecontroller") }

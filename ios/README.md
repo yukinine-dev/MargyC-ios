@@ -6,6 +6,16 @@ an App Store IPA is encrypted and cannot be repackaged like that). So this is a 
 to Claude through the Anthropic API with your own API key, and brings over the parts of the mod that make
 sense outside the Claude app.
 
+## Using your subscription (no API credits)
+
+The **Claude** tab opens claude.ai in an in-app browser. Sign in there **with email** (Google sign-in does not
+work in embedded browsers) and chat on your normal subscription; the login is kept between launches. On top of the
+page the app applies the theme and accent (CSS variables), font, seasonal effects, the Clawd pet and the message
+counter for the stats. The CSS variable names are written from memory and may need adjusting when claude.ai changes.
+
+Not available on this tab: system prompt presets, meme models and in-chat search/export — they need the app's own
+requests, which the website does not let us change. They work in the **API** tab, which needs an API key.
+
 ## What is ported
 
 | Android mod | iOS app |
